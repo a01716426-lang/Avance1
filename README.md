@@ -19,6 +19,7 @@ EL CÓDIGO SE ENCUENTRA EN OTRO ARCHIVO DEL REPOSITORIO EN EL ARCHIVO "Avance1_B
 - Programa Fase 5: Entregado /
 - Programa Fase 6: Entregado /
 - Programa Fase 7: Entregado /
+- Programa Fase 8: Entregado /
 
 Se introduce un nuevo archivo con el nombre de "pseudocodigo.md" donde se guardará el pseudocódigo.
 Al archivo "Avance1_BuscadorDeArchivos.py" se le cambiará el pseudocódigo a código además de cambiar el nombre del archivo a "buscador_de_archivos.py".
@@ -44,6 +45,12 @@ Agrego las fuentes de la sección agregada e investigada de líneas 9-20.
 - leyaa.ai. (s. f.). How to use os.walk in Python: Syntax and examples. https://leyaa.ai/codefly/learn/python/qna/how-to-use-os-walk-in-python
 - Ortiz, A., & Martínez, Y. (s. f.). Convenciones de estilo para Python [Material de curso]. TC1028 Pensamiento Computacional para Ingeniería, Tecnológico de Monterrey.
 - van Rossum, G., Warsaw, B., & Coghlan, N. (2001). PEP 8 – Style guide for Python code. https://peps.python.org/pep-0008/
+
+Agrego las fuentes investigadas para las cadenas strings
+- Python Software Foundation. (s. f.). Built-in types: String methods. Python3 documentation. Recuperado el 15 de noviembre de 2026, de https://docs.python.org/3/library/stdtypes.html#string-methods
+- Python Software Foundation. (s. f.). os.path: Common pathname manipulations. Python 3 documentation. Recuperado el 15 de noviembre de 2026, de https://docs.python.org/3/library/os.path.html
+- Python Software Foundation. (s. f.). os: Miscellaneous operating system interfaces (os.walk). Python 3 documentation. Recuperado el 15 de noviembre de 2026, de https://docs.python.org/3/library/os.html#os.walk
+- W3Schools. (s. f.). Python String Methods. Recuperado el 15 de noviembre de 2026, de https://www.w3schools.com/python/python_strings_methods.asp
 
 ____________________________________________
 
