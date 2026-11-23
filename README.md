@@ -20,6 +20,7 @@ EL CÓDIGO SE ENCUENTRA EN OTRO ARCHIVO DEL REPOSITORIO EN EL ARCHIVO "Avance1_B
 - Programa Fase 6: Entregado /
 - Programa Fase 7: Entregado /
 - Programa Fase 8: Entregado /
+- Programa Fase 9: Entregado /
 
 Se introduce un nuevo archivo con el nombre de "pseudocodigo.md" donde se guardará el pseudocódigo.
 Al archivo "Avance1_BuscadorDeArchivos.py" se le cambiará el pseudocódigo a código además de cambiar el nombre del archivo a "buscador_de_archivos.py".
@@ -52,6 +53,9 @@ Agrego las fuentes investigadas para las cadenas strings
 - Python Software Foundation. (s. f.). os: Miscellaneous operating system interfaces (os.walk). Python 3 documentation. Recuperado el 15 de noviembre de 2026, de https://docs.python.org/3/library/os.html#os.walk
 - W3Schools. (s. f.). Python String Methods. Recuperado el 15 de noviembre de 2026, de https://www.w3schools.com/python/python_strings_methods.asp
 
+Agrego las fuentes investigadas para manejo de archivos
+- Python Software Foundation. (s. f.). Input and output: Reading and writing files. The Python tutorial. Recuperado el 22 de noviembre de 2026, de https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
+- Python Software Foundation. (s. f.). Built-in functions: open. Python 3 documentation. Recuperado el 22 de noviembre de 2026, de https://docs.python.org/3/library/functions.html#open
 ____________________________________________
 
 - Nicolás Fernández Ocaña
