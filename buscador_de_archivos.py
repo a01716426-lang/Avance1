@@ -51,6 +51,26 @@ def buscar_archivos(carpeta, nombre_buscado, extension):
     return resultados, total_encontrados, porcentaje_coincidencia
 
 
+def guardar_reporte(carpeta, nombre_buscado, extension, resultados,
+                    total_encontrados, porcentaje_coincidencia):
+    # Escribe el reporte de la busqueda en un archivo (modo w)
+    with open("reporte_busqueda.txt", "w", encoding="utf-8") as reporte:
+        reporte.write("Carpeta: " + carpeta + "\n")
+        reporte.write("Nombre buscado: " + nombre_buscado + "\n")
+        reporte.write("Extension: " + extension + "\n")
+        reporte.write("Total encontrados: " + str(total_encontrados) + "\n")
+        reporte.write(f"Porcentaje: {porcentaje_coincidencia:.2f}%\n")
+        for ruta in resultados:
+            reporte.write(ruta + "\n")
+
+
+def mostrar_reporte():
+    # Lee el reporte guardado y lo muestra en pantalla (modo r)
+    with open("reporte_busqueda.txt", "r", encoding="utf-8") as reporte:
+        for linea in reporte:
+            print(limpiar_texto(linea))
+
+
 def principal():
     # Pide los datos al usuario y muestra los resultados
     carpeta = limpiar_texto(input("Introduce la ruta de la carpeta: "))
@@ -77,6 +97,11 @@ def principal():
             print(ruta)
 
         print(f"porcentaje de coincidencia: {porcentaje_coincidencia:.2f}%")
+
+    guardar_reporte(carpeta, nombre_buscado, extension, resultados,
+                    total_encontrados, porcentaje_coincidencia)
+    print("Reporte guardado:")
+    mostrar_reporte()
 
 
 principal()
