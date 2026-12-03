@@ -1,0 +1,20 @@
+## Autoevaluación y solicitud de reevaluación
+
+Esta sección resume el estado de mi proyecto (buscador de archivos) frente a la tabla de evaluación. La calificación actual es de **50 %** (4 de 8 criterios calificados). A continuación explico qué falta por evaluar y en qué criterios solicito una reevaluación, con la evidencia en el código (`buscador_de_archivos.py`).
+
+### 1. Pendiente de evaluación
+
+| Criterio | Estado | Evidencia en el proyecto |
+|---|---|---|
+| Manipulación de cadenas (Avance 8) | Sin calificar | `limpiar_texto` usa `strip()` para quitar espacios y comillas de la ruta y el nombre. `normalizar_extension` usa `lower()` y `startswith()` para aceptar `png`, `.png` o `.PNG`. `buscar_archivos` usa `lower()`, el operador `in` y `endswith()` para buscar por nombre y por extensión. Además se valida que el nombre no quede vacío. |
+| Uso de archivos (Avance 9) | Sin calificar | `guardar_reporte` abre `reporte_busqueda.txt` en modo `"w"` para guardar el resultado de la búsqueda. `mostrar_reporte` lo abre en modo `"r"` y lo muestra línea por línea. Ambas usan `with open(...)`. |
+| Código sin basura, estilo PEP 8, control de versiones y referencias al API de Python (Final) | Aún no se evalúan | Estoy revisando cada punto para llegar a la entrega final en orden. |
+
+### 2. Criterios en los que solicito reevaluación
+
+| Criterio | Calificación actual | Observación recibida | Por qué solicito reevaluación |
+|---|---|---|---|
+| Situación problema (Avance 1) | 0 | "Se explica claramente la idea del programa y su utilidad aunque debes considerar que deberás cubrir todos los temas de la clase en este proyecto y es probable que tengas que complementarlo." | La observación reconoce que el problema está claro y pide que el proyecto cubra los temas de la clase. Desde entonces lo complementé con: operadores aritméticos (contadores y porcentaje de coincidencia), condicionales (`if / elif / else` anidados), ciclos (`for` para recorrer carpetas y archivos, `while` para validar datos), listas (`resultados`), cadenas (Avance 8), archivos (Avance 9), funciones con parámetros y `return`, y la biblioteca `os`. Solicito que se reconsidere el criterio con el proyecto actual. |
+| Operadores aritméticos (Avance 2) | 0 | "Únicamente se brindó pseudocódigo" | El programa ya incluye código con operadores aritméticos con una función real: la suma para los contadores de archivos revisados y encontrados, y la multiplicación y división para el porcentaje de coincidencia: `total_encontrados * 100 / total_archivos_revisados`. Se evita la división entre cero. |
+| Funciones y paso de parámetros (Avance 3) | 0 | "Sigue siendo únicamente comentarios en el archivo .py" | El código ya está dividido en funciones reutilizables con parámetros y `return`: `limpiar_texto(texto)`, `normalizar_extension(extension)`, `buscar_archivos(carpeta, nombre_buscado, extension)` (que regresa tres valores), `guardar_reporte(...)`, `mostrar_reporte()` y `principal()`. |
+| Matrices (Avance 7) | 0 | "No hay uso de matrices" | Decidí no usar matrices porque el programa guarda un solo dato por resultado (la ruta del archivo), por lo que una lista simple es la estructura más apropiada. Solicito que se considere la justificación incluida en este repositorio (sección *Justificación sobre las listas anidadas*). |
