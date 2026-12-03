@@ -39,6 +39,44 @@ fila sería un archivo y cada columna un dato. Mi programa no guarda esos
 datos, así que si usara una matriz solo haría el código más complicado sin
 que el programa funcione mejor.
 
+## COMO USAR EL BUSCADOR DE ARCHIVOS EL CODIGO
+Este programa busca archivos por nombre dentro de una carpeta y todas sus subcarpetas. Permite filtrar por extensión, muestra cuántos archivos coinciden y guarda un reporte en un archivo de texto.
+
+### Requisitos
+- Python 3 instalado.
+- No se necesita instalar ninguna biblioteca externa (solo se usa `os`, que ya viene con Python).
+
+### Pasos
+
+1. **Descarga** el archivo `buscador_de_archivos.py` y guárdalo en una carpeta de tu computadora.
+2. **Abre una terminal** en esa carpeta (o ábrelo en VS Code).
+3. **Ejecuta el programa**:
+   ```
+   python buscador_de_archivos.py
+   ```
+   En VS Code también puedes presionar el botón de "Run Python File".
+4. **Escribe la ruta de la carpeta** donde quieres buscar, por ejemplo `C:\Users\nico2\Pictures`. Puedes pegarla con o sin comillas. Si la carpeta no existe, el programa te lo avisa y te la vuelve a pedir.
+5. **Escribe el nombre (o parte del nombre)** del archivo que buscas, por ejemplo `escudo`. No distingue mayúsculas de minúsculas y no puede quedar vacío.
+6. **Escribe la extensión** si quieres filtrar por tipo de archivo (por ejemplo `png` o `.png`). Presiona Enter si quieres buscar en todos los tipos.
+7. **Revisa el resultado**: el programa muestra el total de archivos encontrados, la ruta completa de cada uno y el porcentaje de coincidencia (archivos encontrados entre archivos revisados).
+8. **Consulta el reporte**: al terminar, el programa guarda `reporte_busqueda.txt` en la carpeta desde donde lo ejecutaste y lo muestra en pantalla. Cada búsqueda reemplaza el reporte anterior.
+
+### Ejemplo de ejecución
+Introduce la ruta de la carpeta: C:\Users\nico2\Pictures
+Introduce el archivo: escudo
+Introduce la extension (Enter para todas):
+total encontrados: 1
+C:\Users\nico2\Pictures\escudo.png
+porcentaje de coincidencia: 0.63%
+Reporte guardado:
+Carpeta: C:\Users\nico2\Pictures
+Nombre buscado: escudo
+Extension:
+Total encontrados: 1
+Porcentaje: 0.63%
+C:\Users\nico2\Pictures\escudo.png
+```
+
 Agrego las fuentes de la sección agregada e investigada de líneas 9-20.
 - Python Software Foundation. (s. f.). os — Miscellaneous operating system interfaces: os.walk. https://docs.python.org/3/library/os.html#os.walk
 - W3Schools. (s. f.). Python os.walk() method. https://www.w3schools.com/python/ref_os_walk.asp
