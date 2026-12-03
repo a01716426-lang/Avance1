@@ -77,6 +77,28 @@ Porcentaje: 0.63%
 C:\Users\nico2\Pictures\escudo.png
 ```
 
+
+
+## Funciones nuevas usadas en el proyecto y referencias
+Estas son las funciones que usé y que no son operaciones básicas del lenguaje, con lo que hace cada una, dónde la uso en mi programa y por qué.
+
+| Función | Qué hace | Dónde la uso | Por qué |
+|---|---|---|---|
+| `os.walk(carpeta)` | Recorre un árbol de carpetas y entrega, por cada una, la ruta de la carpeta, la lista de sus subcarpetas y la lista de sus archivos. | `buscar_archivos` | Para revisar la carpeta indicada y todas sus subcarpetas sin escribir la recursión a mano. |
+| `os.path.join(ruta, nombre)` | Une una ruta y un nombre con el separador correcto del sistema operativo. | `buscar_archivos` | Para guardar la ruta completa de cada archivo encontrado. |
+| `os.path.isdir(ruta)` | Regresa `True` si la ruta es una carpeta que existe. | `principal` | Para validar la carpeta y volver a pedirla con un `while` si no existe. |
+| `str.strip()` | Quita los espacios (o los caracteres indicados) al inicio y al final de un texto. | `limpiar_texto` | Para quitar espacios y comillas, por ejemplo cuando se pega una ruta copiada de Windows. |
+| `str.startswith()` y `str.endswith()` | Regresan `True` si el texto empieza o termina con lo indicado. | `normalizar_extension` y `buscar_archivos` | Para revisar si la extensión ya trae el punto y para filtrar los archivos por tipo. |
+| `open()` con `with` | Abre un archivo en el modo indicado (`"r"` leer, `"w"` escribir, `"a"` agregar) y lo cierra solo al terminar. | `guardar_reporte` y `mostrar_reporte` | Para guardar el reporte de la búsqueda y leerlo después, sin olvidar cerrar el archivo. |
+### Referencias
+Python Software Foundation. (s. f.). *os — Miscellaneous operating system interfaces*. Python 3 documentation. Recuperado el 2 de diciembre de 2026, de https://docs.python.org/3/library/os.html#os.walk
+Python Software Foundation. (s. f.). *os.path — Common pathname manipulations*. Python 3 documentation. Recuperado el 2 de diciembre de 2026, de https://docs.python.org/3/library/os.path.html
+Python Software Foundation. (s. f.). *Built-in Types: String methods*. Python 3 documentation. Recuperado el 2 de diciembre de 2026, de https://docs.python.org/3/builtins/stdtypes.html#string-methods
+Python Software Foundation. (s. f.). *Built-in functions: open*. Python 3 documentation. Recuperado el 2 de diciembre de 2026, de https://docs.python.org/3/builtins/functions.html#open
+Python Software Foundation. (s. f.). *Input and output: Reading and writing files*. The Python tutorial. Recuperado el 2 de diciembre de 2026, de https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files
+
+
+
 Agrego las fuentes de la sección agregada e investigada de líneas 9-20.
 - Python Software Foundation. (s. f.). os — Miscellaneous operating system interfaces: os.walk. https://docs.python.org/3/library/os.html#os.walk
 - W3Schools. (s. f.). Python os.walk() method. https://www.w3schools.com/python/ref_os_walk.asp
